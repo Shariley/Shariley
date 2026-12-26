@@ -11,18 +11,17 @@
 
 I'm a Computer Science student at **Anhalt University of Applied Sciences**, specializing in **Digital Media & Game Development**.
 
-I'm fascinated by the many different fields of computer science and love exploring new technologies, solving problems, and learning how things work.
+Ever since i was a child, I've been fascinated by computers and the science behind them. Other than that, I love discovering new technologies, solving problems, and learning how things work.
 
-What excites me most is the intersection of **technology, creativity, and design**. Whether I'm developing an application, designing a user interface, creating 3D artwork, or experimenting with hardware, I love turning ideas into something real.
-
-I'm especially passionate about **3D Art, Game Design, UI/UX, and Digital Media**, but I'm always curious to explore and learn something new :)
+My Holy Grail is the combination of **technology, creativity, and design**.
+I'm very passionate about **Game Design, 3D Art, UI/UX, and currently discovering the fields of Cybersecurity as my new passion** :)
 
 ### ⋆⭒˚.⋆ Facts About Me ⋆.˚⭒⋆
 
 -  Love combining technical and artistic workflows
 -  Enjoy problem-solving and learning new skills
--  Passionate about games and interactive experiences
 -  Interested in everything from art to software to hardware
+-  Passionate about games and interactive experiences
   
 ---
 
@@ -71,9 +70,6 @@ I'm especially passionate about **3D Art, Game Design, UI/UX, and Digital Media*
 
 ## ☆ Selected Projects ☆
 
-A collection of university projects exploring
-different sides of computer science and digital media.
-
 ### Dreamcatcher
 **Full-Stack Web Application**
 
@@ -98,17 +94,6 @@ with food allergies.
 
 `Figma` `UI/UX` `Accessibility`
 
-### Starlight's Child
-**3D Animation & Digital Media**
-
-A short animated film exploring childhood loneliness,
-combining character production, environment design,
-animation and audiovisual storytelling.
-
-`Blender` `3D Art` `Animation` `DaVinci Resolve`
-
-*More projects and detailed documentation coming soon!*
-
 ---
 
 ## ☆ My Hobbies ☆
@@ -118,14 +103,14 @@ you'll probably find me...
 
 -  Playing video games
 -  Playing the piano
--  Drawing and creating character concepts
--  Learning something new for fun ^^
+-  Learning something new for fun
+-  Drawing
 
 ---
 
 <div align="center">
 
-###  Thanks for checking out my profile ^-^
+###  Thank you for checking me out ^-^
 
 
 </div>
