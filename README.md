@@ -11,7 +11,7 @@
 
 I'm a Computer Science student at **Anhalt University of Applied Sciences**, specializing in **Digital Media & Game Development**.
 
-Ever since i was a child, I've been fascinated by computers and the science behind them. Other than that, I love discovering new technologies, solving problems, and learning how things work.
+Ever since I was a child, I've been fascinated by computers and the science behind them. Other than that, I love discovering new technologies, solving problems, and learning how things work.
 
 My Holy Grail is the combination of **technology, creativity, and design**.
 I'm very passionate about **Game Design, 3D Art, UI/UX, and currently discovering the fields of Cybersecurity as my new passion** :)
