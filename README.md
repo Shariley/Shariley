@@ -70,7 +70,7 @@ I'm very passionate about **Game Design, 3D Art, UI/UX, and currently discoverin
 
 ## ☆ Selected Projects ☆
 
-### Dreamcatcher
+### Dreamcatcher (https://github.com/Shariley/Dreamcatcher)
 **Full-Stack Web Application**
 
 A sleep podcast platform featuring user management,
@@ -78,7 +78,7 @@ database integration and automated deployment.
 
 `Node.js` `Express` `MongoDB` `Docker`
 
-### Pixelbot
+### Pixelbot (https://github.com/Shariley/Pixelbot)
 **Embedded Systems & IoT**
 
 An ESP32-based desktop robot that monitors indoor
@@ -86,7 +86,7 @@ climate conditions and provides visual feedback to easily prevent mold.
 
 `ESP32` `Arduino/C++` `Sensors` `IoT`
 
-### FoodGuard
+### FoodGuard (https://github.com/Shariley/FoodGuard)
 **UI/UX Design & Prototyping**
 
 An interactive app concept designed to help people
